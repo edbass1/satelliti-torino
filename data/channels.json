@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-11-29 06:36",
+  "aggiornato": "2026-11-29 20:57",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -41,7 +41,7 @@
    "nome": "Astra 23.5°E",
    "satelliti": "Astra 3B/3C",
    "lon": 23.5,
-   "canali": 27,
+   "canali": 26,
    "hd": 8,
    "uhd": 0,
    "parziali": 1
@@ -12061,29 +12061,6 @@
    "bouquet": [],
    "sito": "http://www.novy.tv/",
    "agg": "2026-09-10",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "23.5E"
-  },
-  {
-   "id": "20784",
-   "nome": "Kurir TV",
-   "key": "kurir tv",
-   "paese": "Serbia",
-   "genere": "Varie",
-   "lingue": [
-    "Serbo"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-08-07",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
