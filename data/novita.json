@@ -1,11 +1,24 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-11-30 07:08",
+  "aggiornato": "2026-12-01 02:02",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
  "eventi": [
+  {
+   "data": "2026-11-30",
+   "pos": "19.2E",
+   "satellite": "Astra 1P",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Euronews German",
+   "paese": "Francia",
+   "bouquet": "",
+   "ris": "",
+   "key": "euronews german",
+   "in_lista": true
+  },
   {
    "data": "2026-11-29",
    "pos": "23.5E",
@@ -18,6 +31,19 @@
    "ris": "",
    "key": "kurir tv",
    "in_lista": false
+  },
+  {
+   "data": "2026-11-29",
+   "pos": "7W",
+   "satellite": "Nilesat 201",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "AlHayat HD",
+   "paese": "",
+   "bouquet": "",
+   "ris": "HD",
+   "key": "alhayat",
+   "in_lista": true
   },
   {
    "data": "2026-11-28",
@@ -1253,32 +1279,6 @@
    "ris": "",
    "key": "trm network",
    "in_lista": false
-  },
-  {
-   "data": "2026-10-31",
-   "pos": "28.2E",
-   "satellite": "Astra 2G",
-   "tipo": "uscita",
-   "chiuso": false,
-   "nome": "GB News HD",
-   "paese": "Regno Unito",
-   "bouquet": "Sky Digital",
-   "ris": "HD",
-   "key": "gb news",
-   "in_lista": true
-  },
-  {
-   "data": "2026-10-31",
-   "pos": "28.2E",
-   "satellite": "Astra 2G",
-   "tipo": "uscita",
-   "chiuso": false,
-   "nome": "Bloomberg UK HD",
-   "paese": "Regno Unito",
-   "bouquet": "Sky Digital",
-   "ris": "HD",
-   "key": "bloomberg uk",
-   "in_lista": true
   }
  ]
 }

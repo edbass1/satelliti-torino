@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-11-30 07:08",
+  "aggiornato": "2026-12-01 02:02",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -13001,6 +13001,29 @@
    "pos": "19.2E"
   },
   {
+   "id": "16563",
+   "nome": "Euronews German",
+   "key": "euronews german",
+   "paese": "Francia",
+   "genere": "Notizie",
+   "lingue": [
+    "Tedesco"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-11-30",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "19.2E"
+  },
+  {
    "id": "17037",
    "nome": "n-tv Austria",
    "key": "n tv austria",
@@ -13750,29 +13773,6 @@
    "bouquet": [],
    "sito": "",
    "agg": "2025-02-13",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "19.2E"
-  },
-  {
-   "id": "16563",
-   "nome": "Euronews German",
-   "key": "euronews german",
-   "paese": "Francia",
-   "genere": "Notizie",
-   "lingue": [
-    "Tedesco"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2025-04-09",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -42347,6 +42347,29 @@
    "pos": "7W"
   },
   {
+   "id": "18051",
+   "nome": "AlHayat HD",
+   "key": "alhayat",
+   "paese": "",
+   "genere": "Varie",
+   "lingue": [
+    "Arabo"
+   ],
+   "ris": "HD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-11-29",
+   "ricezione": "difficile",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "7W"
+  },
+  {
    "id": "21500",
    "nome": "On  E HD",
    "key": "on e",
@@ -44644,29 +44667,6 @@
     "Inglese"
    ],
    "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2025-04-13",
-   "ricezione": "difficile",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "7W"
-  },
-  {
-   "id": "18051",
-   "nome": "AlHayat HD",
-   "key": "alhayat",
-   "paese": "",
-   "genere": "Varie",
-   "lingue": [
-    "Arabo"
-   ],
-   "ris": "HD",
    "stato": "chiaro",
    "cas": [],
    "bouquet": [],
