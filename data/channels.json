@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-01 02:02",
+  "aggiornato": "2026-12-02 11:07",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -41,7 +41,7 @@
    "nome": "Astra 23.5°E",
    "satelliti": "Astra 3B/3C",
    "lon": 23.5,
-   "canali": 26,
+   "canali": 27,
    "hd": 8,
    "uhd": 0,
    "parziali": 1
@@ -131,7 +131,7 @@
    "nome": "Nilesat 7°W",
    "satelliti": "Nilesat / Eutelsat 7 West A",
    "lon": -7.0,
-   "canali": 427,
+   "canali": 428,
    "hd": 235,
    "uhd": 0,
    "parziali": 1
@@ -301,6 +301,29 @@
    "bouquet": [],
    "sito": "http://www.meltemtv.com.tr",
    "agg": "2026-10-09",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "42E"
+  },
+  {
+   "id": "18074",
+   "nome": "Ekotürk HD",
+   "key": "ekoturk",
+   "paese": "Turchia",
+   "genere": "Economia",
+   "lingue": [
+    "Turco"
+   ],
+   "ris": "HD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-01",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -4161,29 +4184,6 @@
    "bouquet": [],
    "sito": "",
    "agg": "2026-09-15",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "42E"
-  },
-  {
-   "id": "18074",
-   "nome": "Ekotürk HD",
-   "key": "ekoturk",
-   "paese": "Turchia",
-   "genere": "Economia",
-   "lingue": [
-    "Turco"
-   ],
-   "ris": "HD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-08-16",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -11955,9 +11955,9 @@
    "pos": "23.5E"
   },
   {
-   "id": "2506",
-   "nome": "1+1",
-   "key": "1 1",
+   "id": "16667",
+   "nome": "Pryamiy",
+   "key": "pryamiy",
    "paese": "Ucraina",
    "genere": "Generalista",
    "lingue": [
@@ -11967,8 +11967,31 @@
    "stato": "chiaro",
    "cas": [],
    "bouquet": [],
-   "sito": "http://www.1plus1.ua/",
-   "agg": "2025-03-06",
+   "sito": "",
+   "agg": "2026-12-01",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "23.5E"
+  },
+  {
+   "id": "25120",
+   "nome": "We-Ukraine+",
+   "key": "we ukraine",
+   "paese": "Ucraina",
+   "genere": "Varie",
+   "lingue": [
+    "Ucraino"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-01",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -19247,23 +19270,20 @@
    "pos": "13E"
   },
   {
-   "id": "23125",
-   "nome": "Nuta Gold",
-   "key": "nuta gold",
+   "id": "26246",
+   "nome": "Music Gold",
+   "key": "music gold",
    "paese": "Polonia",
-   "genere": "Intrattenimento",
+   "genere": "Musica",
    "lingue": [
     "Polacco"
    ],
    "ris": "SD",
    "stato": "chiaro",
    "cas": [],
-   "bouquet": [
-    "Orange Polska",
-    "Platforma Canal+"
-   ],
+   "bouquet": [],
    "sito": "",
-   "agg": "2026-09-02",
+   "agg": "2026-12-01",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -19273,23 +19293,20 @@
    "pos": "13E"
   },
   {
-   "id": "16001",
-   "nome": "Nuta TV",
-   "key": "nuta tv",
+   "id": "26247",
+   "nome": "Music TV",
+   "key": "music tv",
    "paese": "Polonia",
-   "genere": "Generalista",
+   "genere": "Musica",
    "lingue": [
     "Polacco"
    ],
    "ris": "SD",
    "stato": "chiaro",
    "cas": [],
-   "bouquet": [
-    "Orange Polska",
-    "Platforma Canal+"
-   ],
+   "bouquet": [],
    "sito": "",
-   "agg": "2026-09-02",
+   "agg": "2026-12-01",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -32336,29 +32353,6 @@
    "pos": "4.8E"
   },
   {
-   "id": "25865",
-   "nome": "Rozpakuy Hit Line",
-   "key": "rozpakuy hit line",
-   "paese": "Ucraina",
-   "genere": "Varie",
-   "lingue": [
-    "Ucraino"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-05-01",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "4.8E"
-  },
-  {
    "id": "13856",
    "nome": "LRT Televizija",
    "key": "lrt televizija",
@@ -32580,6 +32574,29 @@
    "bouquet": [],
    "sito": "",
    "agg": "2026-06-28",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "4.8E"
+  },
+  {
+   "id": "25865",
+   "nome": "Rozpakuy Hit Line",
+   "key": "rozpakuy hit line",
+   "paese": "Ucraina",
+   "genere": "Varie",
+   "lingue": [
+    "Ucraino"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-02",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -36224,6 +36241,27 @@
    "bouquet": [],
    "sito": "http://www.almasirah.tv/",
    "agg": "2025-04-12",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "7W"
+  },
+  {
+   "id": "26245",
+   "nome": "New Drama 2",
+   "key": "new drama 2",
+   "paese": "",
+   "genere": "Serie TV",
+   "lingue": [],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-01",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
