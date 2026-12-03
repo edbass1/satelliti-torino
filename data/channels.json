@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-02 11:07",
+  "aggiornato": "2026-12-03 15:29",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -41,20 +41,20 @@
    "nome": "Astra 23.5°E",
    "satelliti": "Astra 3B/3C",
    "lon": 23.5,
-   "canali": 27,
+   "canali": 25,
    "hd": 8,
    "uhd": 0,
-   "parziali": 1
+   "parziali": 0
   },
   {
    "pos": "19.2E",
    "nome": "Astra 19.2°E",
    "satelliti": "Astra 1M/1N/1P",
    "lon": 19.2,
-   "canali": 211,
+   "canali": 212,
    "hd": 103,
    "uhd": 0,
-   "parziali": 9
+   "parziali": 8
   },
   {
    "pos": "16E",
@@ -74,7 +74,7 @@
    "canali": 234,
    "hd": 137,
    "uhd": 1,
-   "parziali": 9
+   "parziali": 8
   },
   {
    "pos": "9E",
@@ -131,8 +131,8 @@
    "nome": "Nilesat 7°W",
    "satelliti": "Nilesat / Eutelsat 7 West A",
    "lon": -7.0,
-   "canali": 428,
-   "hd": 235,
+   "canali": 429,
+   "hd": 236,
    "uhd": 0,
    "parziali": 1
   },
@@ -7065,31 +7065,6 @@
    "pos": "28.2E"
   },
   {
-   "id": "5602",
-   "nome": "Faith Channel",
-   "key": "faith channel",
-   "paese": "Regno Unito",
-   "genere": "Religione",
-   "lingue": [
-    "Inglese"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [
-    "Sky Digital"
-   ],
-   "sito": "",
-   "agg": "2024-09-14",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "28.2E"
-  },
-  {
    "id": "19654",
    "nome": "Aaj Tak UK",
    "key": "aaj tak uk",
@@ -10190,6 +10165,31 @@
    "pos": "28.2E"
   },
   {
+   "id": "5602",
+   "nome": "Faith Channel",
+   "key": "faith channel",
+   "paese": "Regno Unito",
+   "genere": "Religione",
+   "lingue": [
+    "Inglese"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [
+    "Sky Digital"
+   ],
+   "sito": "",
+   "agg": "2025-11-30",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "28.2E"
+  },
+  {
    "id": "9118",
    "nome": "SonLife Broadcasting Network",
    "key": "sonlife broadcasting network",
@@ -12184,57 +12184,6 @@
    "pos": "23.5E"
   },
   {
-   "id": "1041",
-   "nome": "Bloomberg Europe",
-   "key": "bloomberg europe",
-   "paese": "Regno Unito",
-   "genere": "Economia",
-   "lingue": [
-    "Inglese"
-   ],
-   "ris": "SD",
-   "stato": "parziale",
-   "cas": [],
-   "bouquet": [
-    "M:Sat TV"
-   ],
-   "sito": "http://www.bloomberg.com/",
-   "agg": "2026-11-22",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "23.5E"
-  },
-  {
-   "id": "20570",
-   "nome": "TVCG 1",
-   "key": "tvcg 1",
-   "paese": "Serbia",
-   "genere": "Generalista",
-   "lingue": [],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [
-    "M:Sat TV"
-   ],
-   "sito": "",
-   "agg": "2026-07-10",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": {
-    "paese": "Montenegro",
-    "ente": "RTCG"
-   },
-   "pos": "23.5E"
-  },
-  {
    "id": "25839",
    "nome": "Anixe HD Serie",
    "key": "anixe serie",
@@ -12387,6 +12336,55 @@
    "bouquet": [],
    "sito": "",
    "agg": "2025-03-08",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "19.2E"
+  },
+  {
+   "id": "140",
+   "nome": "Canal Sur Andalucia",
+   "key": "canal sur andalucia",
+   "paese": "Spagna",
+   "genere": "Regionale",
+   "lingue": [
+    "Spagnolo"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "http://www.canalsur.es/",
+   "agg": "2026-12-02",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": {
+    "paese": "Spagna",
+    "ente": "Emittenti regionali pubbliche"
+   },
+   "pos": "19.2E"
+  },
+  {
+   "id": "312",
+   "nome": "Canal 24 Horas",
+   "key": "canal 24 horas",
+   "paese": "Spagna",
+   "genere": "Notizie",
+   "lingue": [
+    "Spagnolo"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "http://www.rtve.es/tve/informa/24horas/",
+   "agg": "2026-12-02",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -13090,34 +13088,6 @@
    "isi": null,
    "pls": "",
    "pubblico": null,
-   "pos": "19.2E"
-  },
-  {
-   "id": "140",
-   "nome": "Canal Sur Andalucia",
-   "key": "canal sur andalucia",
-   "paese": "Spagna",
-   "genere": "Regionale",
-   "lingue": [
-    "Spagnolo"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [
-    "Movistar+"
-   ],
-   "sito": "http://www.canalsur.es/",
-   "agg": "2025-01-17",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": {
-    "paese": "Spagna",
-    "ente": "Emittenti regionali pubbliche"
-   },
    "pos": "19.2E"
   },
   {
@@ -16396,7 +16366,7 @@
    "cas": [],
    "bouquet": [],
    "sito": "http://www.disney.de/disneychannel/",
-   "agg": "2025-06-18",
+   "agg": "2026-12-02",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -17068,7 +17038,7 @@
     "Inglese"
    ],
    "ris": "SD",
-   "stato": "parziale",
+   "stato": "chiaro",
    "cas": [],
    "bouquet": [],
    "sito": "http://www.bloomberg.com/",
@@ -17300,7 +17270,7 @@
    "cas": [],
    "bouquet": [],
    "sito": "",
-   "agg": "2026-07-23",
+   "agg": "2026-12-02",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -20613,7 +20583,7 @@
     "Inglese"
    ],
    "ris": "SD",
-   "stato": "parziale",
+   "stato": "chiaro",
    "cas": [],
    "bouquet": [],
    "sito": "http://www.bloomberg.com/",
@@ -21221,7 +21191,8 @@
    "paese": "",
    "genere": "Varie",
    "lingue": [
-    "Inglese"
+    "Inglese",
+    "Curdo"
    ],
    "ris": "HD",
    "stato": "chiaro",
@@ -28213,7 +28184,7 @@
    "cas": [],
    "bouquet": [],
    "sito": "",
-   "agg": "2024-11-30",
+   "agg": "2026-12-03",
    "ricezione": "buona",
    "nota": "",
    "ms": "mis",
@@ -40686,6 +40657,29 @@
    "bouquet": [],
    "sito": "",
    "agg": "2026-07-12",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "7W"
+  },
+  {
+   "id": "17026",
+   "nome": "Imam Reza TV HD",
+   "key": "imam reza tv",
+   "paese": "",
+   "genere": "Religione",
+   "lingue": [
+    "Arabo"
+   ],
+   "ris": "HD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-02",
    "ricezione": "buona",
    "nota": "",
    "ms": "",

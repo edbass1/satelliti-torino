@@ -1,11 +1,63 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-02 11:07",
+  "aggiornato": "2026-12-03 15:29",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
  "eventi": [
+  {
+   "data": "2026-12-03",
+   "pos": "28.2E",
+   "satellite": "Astra 2G",
+   "tipo": "uscita",
+   "chiuso": false,
+   "nome": "Faith Channel",
+   "paese": "Regno Unito",
+   "bouquet": "Sky Digital",
+   "ris": "",
+   "key": "faith channel",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-03",
+   "pos": "13E",
+   "satellite": "Hot Bird 13F",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Rudaw HD",
+   "paese": "",
+   "bouquet": "",
+   "ris": "HD",
+   "key": "rudaw",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-02",
+   "pos": "19.2E",
+   "satellite": "Astra 1P",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Canal Sur Andalucia",
+   "paese": "Spagna",
+   "bouquet": "",
+   "ris": "",
+   "key": "canal sur andalucia",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-02",
+   "pos": "19.2E",
+   "satellite": "Astra 1P",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Canal 24 Horas",
+   "paese": "Spagna",
+   "bouquet": "",
+   "ris": "",
+   "key": "canal 24 horas",
+   "in_lista": true
+  },
   {
    "data": "2026-12-02",
    "pos": "13E",
@@ -31,6 +83,19 @@
    "ris": "",
    "key": "nuta tv",
    "in_lista": false
+  },
+  {
+   "data": "2026-12-02",
+   "pos": "7W",
+   "satellite": "Eutelsat 7 West A",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Imam Reza TV HD",
+   "paese": "",
+   "bouquet": "",
+   "ris": "HD",
+   "key": "imam reza tv",
+   "in_lista": true
   },
   {
    "data": "2026-12-01",
@@ -1266,32 +1331,6 @@
    "ris": "HD",
    "key": "dijlah zaman",
    "in_lista": false
-  },
-  {
-   "data": "2026-11-02",
-   "pos": "13E",
-   "satellite": "Hot Bird 13G",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "Telecupole",
-   "paese": "Italia",
-   "bouquet": "",
-   "ris": "",
-   "key": "telecupole",
-   "in_lista": true
-  },
-  {
-   "data": "2026-11-02",
-   "pos": "7W",
-   "satellite": "Eutelsat 7 West A",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "NTV Iraq",
-   "paese": "Iraq",
-   "bouquet": "",
-   "ris": "",
-   "key": "ntv iraq",
-   "in_lista": true
   }
  ]
 }
