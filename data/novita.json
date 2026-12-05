@@ -1,11 +1,37 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-05 07:00",
+  "aggiornato": "2026-12-05 20:53",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
  "eventi": [
+  {
+   "data": "2026-12-05",
+   "pos": "39E",
+   "satellite": "Hellas Sat 4",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Big Brother VIP Albania 1",
+   "paese": "Albania",
+   "bouquet": "Tring Digital",
+   "ris": "",
+   "key": "big brother vip albania 1",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-05",
+   "pos": "39E",
+   "satellite": "Hellas Sat 4",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Big Brother VIP Albania 2",
+   "paese": "Albania",
+   "bouquet": "Tring Digital",
+   "ris": "",
+   "key": "big brother vip albania 2",
+   "in_lista": true
+  },
   {
    "data": "2026-12-05",
    "pos": "7W",
