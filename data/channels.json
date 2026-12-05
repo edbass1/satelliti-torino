@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-04 13:57",
+  "aggiornato": "2026-12-05 07:00",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -42425,6 +42425,30 @@
    "pos": "7W"
   },
   {
+   "id": "21107",
+   "nome": "Extra News HD",
+   "key": "extra news",
+   "paese": "Iraq",
+   "genere": "Notizie",
+   "lingue": [
+    "Arabo",
+    "Inglese"
+   ],
+   "ris": "HD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-04",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "7W"
+  },
+  {
    "id": "21499",
    "nome": "On  E",
    "key": "on e",
@@ -44296,6 +44320,52 @@
    "pos": "7W"
   },
   {
+   "id": "10519",
+   "nome": "AlHayah Alaan",
+   "key": "alhayah alaan",
+   "paese": "",
+   "genere": "Generalista",
+   "lingue": [
+    "Arabo"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-04",
+   "ricezione": "difficile",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "7W"
+  },
+  {
+   "id": "13882",
+   "nome": "Alhayat We Alnas",
+   "key": "alhayat we alnas",
+   "paese": "",
+   "genere": "Varie",
+   "lingue": [
+    "Arabo"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-04",
+   "ricezione": "difficile",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "7W"
+  },
+  {
    "id": "18842",
    "nome": "OSN",
    "key": "osn",
@@ -44690,29 +44760,6 @@
    "pos": "7W"
   },
   {
-   "id": "13882",
-   "nome": "Alhayat We Alnas",
-   "key": "alhayat we alnas",
-   "paese": "",
-   "genere": "Varie",
-   "lingue": [
-    "Inglese"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2025-04-13",
-   "ricezione": "difficile",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "7W"
-  },
-  {
    "id": "5349",
    "nome": "A TV",
    "key": "a tv",
@@ -44770,27 +44817,6 @@
    "cas": [],
    "bouquet": [],
    "sito": "http://www.alsahraa.tv/",
-   "agg": "2025-04-13",
-   "ricezione": "difficile",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "7W"
-  },
-  {
-   "id": "20797",
-   "nome": "Al Hayat Alan",
-   "key": "al hayat alan",
-   "paese": "",
-   "genere": "Varie",
-   "lingue": [],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
    "agg": "2025-04-13",
    "ricezione": "difficile",
    "nota": "",
@@ -45089,29 +45115,6 @@
    "bouquet": [],
    "sito": "",
    "agg": "2026-08-14",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "7W"
-  },
-  {
-   "id": "21107",
-   "nome": "Extra News HD",
-   "key": "extra news",
-   "paese": "Iraq",
-   "genere": "Notizie",
-   "lingue": [
-    "Arabo"
-   ],
-   "ris": "HD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2025-04-12",
    "ricezione": "buona",
    "nota": "",
    "ms": "",

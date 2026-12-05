@@ -1,11 +1,115 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-04 13:57",
+  "aggiornato": "2026-12-05 07:00",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
  "eventi": [
+  {
+   "data": "2026-12-05",
+   "pos": "7W",
+   "satellite": "Nilesat 201",
+   "tipo": "uscita",
+   "chiuso": true,
+   "nome": "Alhayat We Alnas",
+   "paese": "",
+   "bouquet": "",
+   "ris": "",
+   "key": "alhayat we alnas",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-05",
+   "pos": "7W",
+   "satellite": "Nilesat 201",
+   "tipo": "uscita",
+   "chiuso": true,
+   "nome": "Al Hayat Alan",
+   "paese": "",
+   "bouquet": "",
+   "ris": "",
+   "key": "al hayat alan",
+   "in_lista": false
+  },
+  {
+   "data": "2026-12-04",
+   "pos": "7W",
+   "satellite": "Nilesat 201",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Extra News HD",
+   "paese": "Iraq",
+   "bouquet": "",
+   "ris": "HD",
+   "key": "extra news",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-04",
+   "pos": "7W",
+   "satellite": "Nilesat 201",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "CBC Sofra",
+   "paese": "Egitto",
+   "bouquet": "",
+   "ris": "",
+   "key": "cbc sofra",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-04",
+   "pos": "7W",
+   "satellite": "Nilesat 201",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "CBC Drama",
+   "paese": "Abu Dhabi",
+   "bouquet": "",
+   "ris": "",
+   "key": "cbc drama",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-04",
+   "pos": "7W",
+   "satellite": "Nilesat 201",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Al Qahera News",
+   "paese": "",
+   "bouquet": "",
+   "ris": "",
+   "key": "al qahera news",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-04",
+   "pos": "7W",
+   "satellite": "Nilesat 201",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "AlHayah Alaan",
+   "paese": "",
+   "bouquet": "",
+   "ris": "",
+   "key": "alhayah alaan",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-04",
+   "pos": "7W",
+   "satellite": "Nilesat 201",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Alhayat We Alnas",
+   "paese": "",
+   "bouquet": "",
+   "ris": "",
+   "key": "alhayat we alnas",
+   "in_lista": true
+  },
   {
    "data": "2026-12-03",
    "pos": "28.2E",
@@ -1200,32 +1304,6 @@
    "bouquet": "",
    "ris": "",
    "key": "osn",
-   "in_lista": true
-  },
-  {
-   "data": "2026-11-04",
-   "pos": "28.2E",
-   "satellite": "Astra 2E",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "Quest Red",
-   "paese": "Regno Unito",
-   "bouquet": "",
-   "ris": "",
-   "key": "quest red",
-   "in_lista": true
-  },
-  {
-   "data": "2026-11-04",
-   "pos": "19.2E",
-   "satellite": "Astra 1P",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "Telesur English",
-   "paese": "Venezuela",
-   "bouquet": "",
-   "ris": "",
-   "key": "telesur english",
    "in_lista": true
   }
  ]
