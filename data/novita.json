@@ -1,11 +1,37 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-08 02:16",
+  "aggiornato": "2026-12-09 00:07",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
  "eventi": [
+  {
+   "data": "2026-12-08",
+   "pos": "28.2E",
+   "satellite": "Astra 2F",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Great! Christmas +1",
+   "paese": "Regno Unito",
+   "bouquet": "",
+   "ris": "",
+   "key": "great christmas 1",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-08",
+   "pos": "28.2E",
+   "satellite": "Astra 2F",
+   "tipo": "uscita",
+   "chiuso": false,
+   "nome": "Together",
+   "paese": "Regno Unito",
+   "bouquet": "Sky Digital",
+   "ris": "",
+   "key": "together",
+   "in_lista": true
+  },
   {
    "data": "2026-12-05",
    "pos": "39E",
@@ -980,19 +1006,6 @@
    "ris": "HD",
    "key": "sky mix",
    "in_lista": true
-  },
-  {
-   "data": "2026-11-08",
-   "pos": "7W",
-   "satellite": "Eutelsat 7 West A",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "Injaz TV",
-   "paese": "non definito",
-   "bouquet": "",
-   "ris": "",
-   "key": "injaz tv",
-   "in_lista": false
   }
  ]
 }

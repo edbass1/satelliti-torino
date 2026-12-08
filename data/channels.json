@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-08 02:16",
+  "aggiornato": "2026-12-09 00:07",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -31,7 +31,7 @@
    "nome": "Astra 28.2°E",
    "satelliti": "Astra 2E/2F/2G",
    "lon": 28.2,
-   "canali": 227,
+   "canali": 228,
    "hd": 80,
    "uhd": 0,
    "parziali": 2
@@ -8135,6 +8135,29 @@
    "pos": "28.2E"
   },
   {
+   "id": "25487",
+   "nome": "Great! Christmas +1",
+   "key": "great christmas 1",
+   "paese": "Regno Unito",
+   "genere": "Intrattenimento",
+   "lingue": [
+    "Inglese"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-08",
+   "ricezione": "difficile",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "28.2E"
+  },
+  {
    "id": "25488",
    "nome": "Great! Mystery +1",
    "key": "great mystery 1",
@@ -8598,8 +8621,8 @@
    "cas": [],
    "bouquet": [],
    "sito": "",
-   "agg": "2026-11-27",
-   "ricezione": "buona",
+   "agg": "2026-12-08",
+   "ricezione": "difficile",
    "nota": "",
    "ms": "",
    "isi": null,
