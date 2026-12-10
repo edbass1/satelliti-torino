@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-09 00:07",
+  "aggiornato": "2026-12-10 03:25",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -101,7 +101,7 @@
    "nome": "Astra 4.8°E",
    "satelliti": "Astra 4A / SES 5",
    "lon": 4.8,
-   "canali": 44,
+   "canali": 40,
    "hd": 16,
    "uhd": 0,
    "parziali": 0
@@ -32161,56 +32161,6 @@
    "pos": "4.8E"
   },
   {
-   "id": "10658",
-   "nome": "PlusPlus",
-   "key": "plusplus",
-   "paese": "Ucraina",
-   "genere": "Documentari",
-   "lingue": [
-    "Ucraino"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [
-    "Viasat Ukraine"
-   ],
-   "sito": "http://www.plus-plus.tv",
-   "agg": "2022-02-25",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "4.8E"
-  },
-  {
-   "id": "12373",
-   "nome": "Bigudi TV",
-   "key": "bigudi tv",
-   "paese": "Ucraina",
-   "genere": "Varie",
-   "lingue": [
-    "Ucraino"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [
-    "Viasat Ukraine"
-   ],
-   "sito": "http://media.1plus1.ua/ru/group/broadcasting/bigudi",
-   "agg": "2022-02-25",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "4.8E"
-  },
-  {
    "id": "8668",
    "nome": "2+2",
    "key": "2 2",
@@ -32282,29 +32232,6 @@
    "pos": "4.8E"
   },
   {
-   "id": "23278",
-   "nome": "24 Kanal",
-   "key": "24 kanal",
-   "paese": "Ucraina",
-   "genere": "Notizie",
-   "lingue": [
-    "Ucraino"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2022-09-08",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "4.8E"
-  },
-  {
    "id": "22017",
    "nome": "Tuso TV",
    "key": "tuso tv",
@@ -32365,29 +32292,6 @@
    "bouquet": [],
    "sito": "",
    "agg": "2025-10-15",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "4.8E"
-  },
-  {
-   "id": "25408",
-   "nome": "Unian Serial",
-   "key": "unian serial",
-   "paese": "Ucraina",
-   "genere": "Serie TV",
-   "lingue": [
-    "Ucraino"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2025-08-06",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
