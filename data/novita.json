@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-10 03:25",
+  "aggiornato": "2026-12-11 06:18",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -883,6 +883,19 @@
    "satellite": "Astra 2E",
    "tipo": "uscita",
    "chiuso": false,
+   "nome": "Food Network",
+   "paese": "Regno Unito",
+   "bouquet": "Sky Digital",
+   "ris": "",
+   "key": "food network",
+   "in_lista": true
+  },
+  {
+   "data": "2026-11-13",
+   "pos": "28.2E",
+   "satellite": "Astra 2E",
+   "tipo": "uscita",
+   "chiuso": false,
    "nome": "Quest Red",
    "paese": "Regno Unito",
    "bouquet": "Sky Digital",
@@ -941,58 +954,6 @@
    "ris": "",
    "key": "gnc",
    "in_lista": true
-  },
-  {
-   "data": "2026-11-10",
-   "pos": "13E",
-   "satellite": "Hot Bird 13G",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "Hadi TV 3",
-   "paese": "",
-   "bouquet": "",
-   "ris": "",
-   "key": "hadi tv 3",
-   "in_lista": true
-  },
-  {
-   "data": "2026-11-10",
-   "pos": "7W",
-   "satellite": "Eutelsat 7 West A",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "Dijla",
-   "paese": "Iraq",
-   "bouquet": "",
-   "ris": "",
-   "key": "dijla",
-   "in_lista": true
-  },
-  {
-   "data": "2026-11-10",
-   "pos": "7W",
-   "satellite": "Eutelsat 7 West A",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "Libya G+",
-   "paese": "",
-   "bouquet": "",
-   "ris": "",
-   "key": "libya g",
-   "in_lista": false
-  },
-  {
-   "data": "2026-11-10",
-   "pos": "7W",
-   "satellite": "Eutelsat 7 West A",
-   "tipo": "uscita",
-   "chiuso": true,
-   "nome": "OSM Wasit",
-   "paese": "",
-   "bouquet": "",
-   "ris": "",
-   "key": "osm wasit",
-   "in_lista": false
   }
  ]
 }
