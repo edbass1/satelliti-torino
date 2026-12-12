@@ -1,11 +1,50 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-11 06:18",
+  "aggiornato": "2026-12-12 06:06",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
  "eventi": [
+  {
+   "data": "2026-12-11",
+   "pos": "28.2E",
+   "satellite": "Astra 2F",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Great! Christmas Ireland",
+   "paese": "Regno Unito",
+   "bouquet": "",
+   "ris": "",
+   "key": "great christmas ireland",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-11",
+   "pos": "9E",
+   "satellite": "Eutelsat 9B",
+   "tipo": "uscita",
+   "chiuso": true,
+   "nome": "Cusano News 7",
+   "paese": "",
+   "bouquet": "",
+   "ris": "",
+   "key": "cusano news 7",
+   "in_lista": false
+  },
+  {
+   "data": "2026-12-11",
+   "pos": "9E",
+   "satellite": "Eutelsat 9B",
+   "tipo": "uscita",
+   "chiuso": true,
+   "nome": "Canale 235",
+   "paese": "",
+   "bouquet": "",
+   "ris": "",
+   "key": "canale 235",
+   "in_lista": false
+  },
   {
    "data": "2026-12-08",
    "pos": "28.2E",

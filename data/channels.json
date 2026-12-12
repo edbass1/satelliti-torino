@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-11 06:18",
+  "aggiornato": "2026-12-12 06:06",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -21,8 +21,8 @@
    "nome": "Hellas Sat 39°E",
    "satelliti": "Hellas Sat 3/4",
    "lon": 39.0,
-   "canali": 34,
-   "hd": 16,
+   "canali": 30,
+   "hd": 14,
    "uhd": 1,
    "parziali": 2
   },
@@ -31,7 +31,7 @@
    "nome": "Astra 28.2°E",
    "satelliti": "Astra 2E/2F/2G",
    "lon": 28.2,
-   "canali": 228,
+   "canali": 229,
    "hd": 80,
    "uhd": 0,
    "parziali": 2
@@ -81,8 +81,8 @@
    "nome": "Eutelsat 9°E",
    "satelliti": "Eutelsat 9B",
    "lon": 9.0,
-   "canali": 295,
-   "hd": 218,
+   "canali": 293,
+   "hd": 217,
    "uhd": 0,
    "parziali": 1
   },
@@ -5180,115 +5180,6 @@
    "pos": "39E"
   },
   {
-   "id": "138",
-   "nome": "Rai 1",
-   "key": "rai 1",
-   "paese": "Italia",
-   "genere": "Generalista",
-   "lingue": [
-    "Italiano"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [
-    "Tring Digital"
-   ],
-   "sito": "http://www.raiuno.rai.it/",
-   "agg": "2026-10-19",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": {
-    "paese": "Italia",
-    "ente": "RAI"
-   },
-   "pos": "39E"
-  },
-  {
-   "id": "22245",
-   "nome": "RTSH Sport",
-   "key": "rtsh sport",
-   "paese": "Albania",
-   "genere": "Sport",
-   "lingue": [],
-   "ris": "HD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [
-    "Tring Digital"
-   ],
-   "sito": "",
-   "agg": "2026-10-19",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": {
-    "paese": "Albania",
-    "ente": "RTSH"
-   },
-   "pos": "39E"
-  },
-  {
-   "id": "305",
-   "nome": "Rai 2",
-   "key": "rai 2",
-   "paese": "Italia",
-   "genere": "Generalista",
-   "lingue": [
-    "Italiano"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [
-    "Mediaset",
-    "Tring Digital"
-   ],
-   "sito": "http://www.raidue.rai.it/",
-   "agg": "2026-10-19",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": {
-    "paese": "Italia",
-    "ente": "RAI"
-   },
-   "pos": "39E"
-  },
-  {
-   "id": "8475",
-   "nome": "Mediaset Italia",
-   "key": "mediaset italia",
-   "paese": "Italia",
-   "genere": "Generalista",
-   "lingue": [
-    "Italiano"
-   ],
-   "ris": "HD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [
-    "Mediaset",
-    "Tring Digital"
-   ],
-   "sito": "http://www.mediasetitalia.com/",
-   "agg": "2026-10-19",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "39E"
-  },
-  {
    "id": "25617",
    "nome": "Big Brother VIP Albania 1",
    "key": "big brother vip albania 1",
@@ -8126,6 +8017,29 @@
    ],
    "sito": "",
    "agg": "2026-08-27",
+   "ricezione": "difficile",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "28.2E"
+  },
+  {
+   "id": "25483",
+   "nome": "Great! Christmas Ireland",
+   "key": "great christmas ireland",
+   "paese": "Regno Unito",
+   "genere": "Intrattenimento",
+   "lingue": [
+    "Inglese"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-11",
    "ricezione": "difficile",
    "nota": "",
    "ms": "",
@@ -13624,7 +13538,7 @@
    "cas": [],
    "bouquet": [],
    "sito": "http://www.aragontelevision.es/",
-   "agg": "2025-03-01",
+   "agg": "2026-12-11",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -14833,7 +14747,7 @@
    "cas": [],
    "bouquet": [],
    "sito": "",
-   "agg": "2025-02-13",
+   "agg": "2026-12-11",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -25586,27 +25500,6 @@
    "pos": "9E"
   },
   {
-   "id": "25265",
-   "nome": "Cusano News 7",
-   "key": "cusano news 7",
-   "paese": "Italia",
-   "genere": "Notizie",
-   "lingue": [],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2025-12-02",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "mis",
-   "isi": 3,
-   "pls": "Root+8",
-   "pubblico": null,
-   "pos": "9E"
-  },
-  {
    "id": "24588",
    "nome": "Sicilia 242",
    "key": "sicilia 242",
@@ -26883,7 +26776,7 @@
    "cas": [],
    "bouquet": [],
    "sito": "",
-   "agg": "2026-11-07",
+   "agg": "2026-12-11",
    "ricezione": "buona",
    "nota": "",
    "ms": "mis",
@@ -28257,7 +28150,7 @@
    "cas": [],
    "bouquet": [],
    "sito": "",
-   "agg": "2026-12-03",
+   "agg": "2026-12-11",
    "ricezione": "buona",
    "nota": "",
    "ms": "mis",
@@ -28709,27 +28602,6 @@
    "key": "canale 163",
    "paese": "Italia",
    "genere": "Generalista",
-   "lingue": [],
-   "ris": "HD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2025-07-29",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "def",
-   "isi": 33,
-   "pls": "",
-   "pubblico": null,
-   "pos": "9E"
-  },
-  {
-   "id": "21875",
-   "nome": "Canale 235",
-   "key": "canale 235",
-   "paese": "Italia",
-   "genere": "Varie",
    "lingue": [],
    "ris": "HD",
    "stato": "chiaro",
@@ -29717,7 +29589,7 @@
    "cas": [],
    "bouquet": [],
    "sito": "http://www.telegenova.com",
-   "agg": "2026-09-10",
+   "agg": "2026-12-11",
    "ricezione": "buona",
    "nota": "",
    "ms": "mis",
