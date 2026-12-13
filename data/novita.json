@@ -1,11 +1,141 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-12 06:06",
+  "aggiornato": "2026-12-13 04:57",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
  "eventi": [
+  {
+   "data": "2026-12-12",
+   "pos": "42E",
+   "satellite": "Turksat 6A",
+   "tipo": "uscita",
+   "chiuso": true,
+   "nome": "Gonca TV",
+   "paese": "",
+   "bouquet": "",
+   "ris": "",
+   "key": "gonca tv",
+   "in_lista": false
+  },
+  {
+   "data": "2026-12-12",
+   "pos": "9E",
+   "satellite": "Eutelsat 9B",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Telereporter",
+   "paese": "Italia",
+   "bouquet": "",
+   "ris": "",
+   "key": "telereporter",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-12",
+   "pos": "9E",
+   "satellite": "Eutelsat 9B",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "TRS",
+   "paese": "Italia",
+   "bouquet": "",
+   "ris": "",
+   "key": "trs",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-12",
+   "pos": "9E",
+   "satellite": "Eutelsat 9B",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Italia 8 Prestige",
+   "paese": "Italia",
+   "bouquet": "",
+   "ris": "",
+   "key": "italia 8 prestige",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-12",
+   "pos": "9E",
+   "satellite": "Eutelsat 9B",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "CR1",
+   "paese": "Italia",
+   "bouquet": "",
+   "ris": "",
+   "key": "cr1",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-12",
+   "pos": "9E",
+   "satellite": "Eutelsat 9B",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "RBE TV",
+   "paese": "Italia",
+   "bouquet": "",
+   "ris": "",
+   "key": "rbe tv",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-12",
+   "pos": "9E",
+   "satellite": "Eutelsat 9B",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Telestense Gold",
+   "paese": "Italia",
+   "bouquet": "",
+   "ris": "",
+   "key": "telestense gold",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-12",
+   "pos": "9E",
+   "satellite": "Eutelsat 9B",
+   "tipo": "uscita",
+   "chiuso": false,
+   "nome": "Telestense",
+   "paese": "",
+   "bouquet": "",
+   "ris": "",
+   "key": "telestense",
+   "in_lista": false
+  },
+  {
+   "data": "2026-12-12",
+   "pos": "7E",
+   "satellite": "Eutelsat 7C",
+   "tipo": "uscita",
+   "chiuso": true,
+   "nome": "Home+ HD",
+   "paese": "",
+   "bouquet": "",
+   "ris": "HD",
+   "key": "home",
+   "in_lista": false
+  },
+  {
+   "data": "2026-12-12",
+   "pos": "30W",
+   "satellite": "Hispasat 30W-6",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Press TV HD",
+   "paese": "Iran",
+   "bouquet": "",
+   "ris": "HD",
+   "key": "press tv",
+   "in_lista": true
+  },
   {
    "data": "2026-12-11",
    "pos": "28.2E",
@@ -242,19 +372,6 @@
   },
   {
    "data": "2026-12-02",
-   "pos": "19.2E",
-   "satellite": "Astra 1P",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "Canal 24 Horas",
-   "paese": "Spagna",
-   "bouquet": "",
-   "ris": "",
-   "key": "canal 24 horas",
-   "in_lista": true
-  },
-  {
-   "data": "2026-12-02",
    "pos": "13E",
    "satellite": "Hot Bird 13G",
    "tipo": "uscita",
@@ -468,11 +585,11 @@
    "tipo": "entrata",
    "chiuso": false,
    "nome": "Belle Amie",
-   "paese": "Serbia",
+   "paese": "",
    "bouquet": "",
    "ris": "",
    "key": "belle amie",
-   "in_lista": true
+   "in_lista": false
   },
   {
    "data": "2026-11-24",
@@ -980,19 +1097,6 @@
    "ris": "",
    "key": "ntd tv new tang dynasty tv",
    "in_lista": false
-  },
-  {
-   "data": "2026-11-12",
-   "pos": "13E",
-   "satellite": "Hot Bird 13G",
-   "tipo": "uscita",
-   "chiuso": false,
-   "nome": "GNC",
-   "paese": "",
-   "bouquet": "",
-   "ris": "",
-   "key": "gnc",
-   "in_lista": true
   }
  ]
 }

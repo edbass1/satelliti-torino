@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-12 06:06",
+  "aggiornato": "2026-12-13 04:57",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -11,7 +11,7 @@
    "nome": "Türksat 42°E",
    "satelliti": "Türksat 3A/4A/5B/6A",
    "lon": 42.0,
-   "canali": 209,
+   "canali": 208,
    "hd": 124,
    "uhd": 1,
    "parziali": 0
@@ -41,7 +41,7 @@
    "nome": "Astra 23.5°E",
    "satelliti": "Astra 3B/3C",
    "lon": 23.5,
-   "canali": 25,
+   "canali": 24,
    "hd": 8,
    "uhd": 0,
    "parziali": 0
@@ -54,7 +54,7 @@
    "canali": 212,
    "hd": 103,
    "uhd": 0,
-   "parziali": 8
+   "parziali": 9
   },
   {
    "pos": "16E",
@@ -81,8 +81,8 @@
    "nome": "Eutelsat 9°E",
    "satelliti": "Eutelsat 9B",
    "lon": 9.0,
-   "canali": 293,
-   "hd": 217,
+   "canali": 299,
+   "hd": 219,
    "uhd": 0,
    "parziali": 1
   },
@@ -91,8 +91,8 @@
    "nome": "Eutelsat 7°E",
    "satelliti": "Eutelsat 7C",
    "lon": 7.0,
-   "canali": 24,
-   "hd": 17,
+   "canali": 23,
+   "hd": 16,
    "uhd": 0,
    "parziali": 0
   },
@@ -141,7 +141,7 @@
    "nome": "Hispasat 30°W",
    "satelliti": "Hispasat 30W-5/30W-6",
    "lon": -30.0,
-   "canali": 16,
+   "canali": 17,
    "hd": 9,
    "uhd": 0,
    "parziali": 0
@@ -3338,29 +3338,6 @@
    "key": "brt 3",
    "paese": "Turchia",
    "genere": "Generalista",
-   "lingue": [
-    "Turco"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-08-16",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "42E"
-  },
-  {
-   "id": "14939",
-   "nome": "Gonca TV",
-   "key": "gonca tv",
-   "paese": "Turchia",
-   "genere": "Varie",
    "lingue": [
     "Turco"
    ],
@@ -11873,29 +11850,6 @@
    "pos": "23.5E"
   },
   {
-   "id": "4553",
-   "nome": "Belle Amie",
-   "key": "belle amie",
-   "paese": "Serbia",
-   "genere": "Regionale",
-   "lingue": [
-    "Serbo"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "http://www.belleamie.co.yu/",
-   "agg": "2026-11-27",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "23.5E"
-  },
-  {
    "id": "25131",
    "nome": "Espreso TV HD",
    "key": "espreso tv",
@@ -12367,7 +12321,7 @@
     "Spagnolo"
    ],
    "ris": "SD",
-   "stato": "chiaro",
+   "stato": "parziale",
    "cas": [],
    "bouquet": [],
    "sito": "http://www.rtve.es/tve/informa/24horas/",
@@ -26581,6 +26535,29 @@
    "pos": "9E"
   },
   {
+   "id": "6523",
+   "nome": "Telereporter",
+   "key": "telereporter",
+   "paese": "Italia",
+   "genere": "Generalista",
+   "lingue": [
+    "Italiano"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-12",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "mis",
+   "isi": 14,
+   "pls": "Root+8",
+   "pubblico": null,
+   "pos": "9E"
+  },
+  {
    "id": "22467",
    "nome": "Telecity Lombardia",
    "key": "telecity lombardia",
@@ -26878,6 +26855,52 @@
    "pos": "9E"
   },
   {
+   "id": "26258",
+   "nome": "TRS",
+   "key": "trs",
+   "paese": "Italia",
+   "genere": "Varie",
+   "lingue": [
+    "Italiano"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-12",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "mis",
+   "isi": 14,
+   "pls": "Root+8",
+   "pubblico": null,
+   "pos": "9E"
+  },
+  {
+   "id": "26259",
+   "nome": "CR1",
+   "key": "cr1",
+   "paese": "Italia",
+   "genere": "Regionale",
+   "lingue": [
+    "Italiano"
+   ],
+   "ris": "HD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-12",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "mis",
+   "isi": 14,
+   "pls": "Root+8",
+   "pubblico": null,
+   "pos": "9E"
+  },
+  {
    "id": "22627",
    "nome": "Radio Birikina TV",
    "key": "radio birikina tv",
@@ -26892,6 +26915,29 @@
    "bouquet": [],
    "sito": "",
    "agg": "2023-06-28",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "mis",
+   "isi": 14,
+   "pls": "Root+8",
+   "pubblico": null,
+   "pos": "9E"
+  },
+  {
+   "id": "5066",
+   "nome": "Italia 8 Prestige",
+   "key": "italia 8 prestige",
+   "paese": "Italia",
+   "genere": "Televendite",
+   "lingue": [
+    "Italiano"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-12",
    "ricezione": "buona",
    "nota": "",
    "ms": "mis",
@@ -27944,6 +27990,29 @@
    "bouquet": [],
    "sito": "http://www.motori.tv/",
    "agg": "2023-06-26",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "mis",
+   "isi": 15,
+   "pls": "Root+8",
+   "pubblico": null,
+   "pos": "9E"
+  },
+  {
+   "id": "26260",
+   "nome": "RBE TV",
+   "key": "rbe tv",
+   "paese": "Italia",
+   "genere": "Regionale",
+   "lingue": [
+    "Italiano"
+   ],
+   "ris": "HD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-12",
    "ricezione": "buona",
    "nota": "",
    "ms": "mis",
@@ -29783,6 +29852,29 @@
    "pos": "9E"
   },
   {
+   "id": "22691",
+   "nome": "Telemax",
+   "key": "telemax",
+   "paese": "Italia",
+   "genere": "Varie",
+   "lingue": [
+    "Italiano"
+   ],
+   "ris": "HD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-12",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "mis",
+   "isi": 24,
+   "pls": "Root+8",
+   "pubblico": null,
+   "pos": "9E"
+  },
+  {
    "id": "22692",
    "nome": "InfoMediaNews",
    "key": "infomedianews",
@@ -30919,20 +31011,20 @@
    "pos": "9E"
   },
   {
-   "id": "22554",
-   "nome": "Telestense",
-   "key": "telestense",
+   "id": "26261",
+   "nome": "Telestense Gold",
+   "key": "telestense gold",
    "paese": "Italia",
-   "genere": "Regionale",
+   "genere": "Generalista",
    "lingue": [
     "Italiano"
    ],
-   "ris": "HD",
+   "ris": "SD",
    "stato": "chiaro",
    "cas": [],
    "bouquet": [],
    "sito": "",
-   "agg": "2024-07-28",
+   "agg": "2026-12-12",
    "ricezione": "buona",
    "nota": "",
    "ms": "mis",
@@ -31245,27 +31337,6 @@
    "lingue": [
     "Farsi"
    ],
-   "ris": "HD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-04-21",
-   "ricezione": "difficile",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "7E"
-  },
-  {
-   "id": "24938",
-   "nome": "Home+ HD",
-   "key": "home",
-   "paese": "",
-   "genere": "Intrattenimento",
-   "lingue": [],
    "ris": "HD",
    "stato": "chiaro",
    "cas": [],
@@ -45771,6 +45842,29 @@
    "bouquet": [],
    "sito": "",
    "agg": "2025-03-08",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "30W"
+  },
+  {
+   "id": "12540",
+   "nome": "Press TV HD",
+   "key": "press tv",
+   "paese": "Iran",
+   "genere": "Notizie",
+   "lingue": [
+    "Inglese"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-12",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
