@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-14 04:15",
+  "aggiornato": "2026-12-16 06:36",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -54,7 +54,7 @@
    "canali": 212,
    "hd": 103,
    "uhd": 0,
-   "parziali": 9
+   "parziali": 8
   },
   {
    "pos": "16E",
@@ -131,8 +131,8 @@
    "nome": "Nilesat 7°W",
    "satelliti": "Nilesat / Eutelsat 7 West A",
    "lon": -7.0,
-   "canali": 429,
-   "hd": 236,
+   "canali": 430,
+   "hd": 237,
    "uhd": 0,
    "parziali": 1
   },
@@ -12321,7 +12321,7 @@
     "Spagnolo"
    ],
    "ris": "SD",
-   "stato": "parziale",
+   "stato": "chiaro",
    "cas": [],
    "bouquet": [],
    "sito": "http://www.rtve.es/tve/informa/24horas/",
@@ -14816,7 +14816,7 @@
    "cas": [],
    "bouquet": [],
    "sito": "http://europe.cnn.com/CNNI/",
-   "agg": "2025-06-18",
+   "agg": "2026-12-15",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -17075,7 +17075,7 @@
    "cas": [],
    "bouquet": [],
    "sito": "",
-   "agg": "2025-01-09",
+   "agg": "2026-12-15",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -37675,6 +37675,29 @@
    "bouquet": [],
    "sito": "http://www.toyoraljanah.com/",
    "agg": "2026-03-02",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "7W"
+  },
+  {
+   "id": "26267",
+   "nome": "Arab-i",
+   "key": "arab i",
+   "paese": "",
+   "genere": "Varie",
+   "lingue": [
+    "Arabo"
+   ],
+   "ris": "HD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-15",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
