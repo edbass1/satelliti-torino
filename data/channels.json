@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-16 06:36",
+  "aggiornato": "2026-12-17 05:40",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -101,7 +101,7 @@
    "nome": "Astra 4.8°E",
    "satelliti": "Astra 4A / SES 5",
    "lon": 4.8,
-   "canali": 40,
+   "canali": 38,
    "hd": 16,
    "uhd": 0,
    "parziali": 0
@@ -131,8 +131,8 @@
    "nome": "Nilesat 7°W",
    "satelliti": "Nilesat / Eutelsat 7 West A",
    "lon": -7.0,
-   "canali": 430,
-   "hd": 237,
+   "canali": 426,
+   "hd": 233,
    "uhd": 0,
    "parziali": 1
   },
@@ -32064,29 +32064,6 @@
    "pos": "4.8E"
   },
   {
-   "id": "24988",
-   "nome": "Svit+",
-   "key": "svit",
-   "paese": "Ucraina",
-   "genere": "Generalista",
-   "lingue": [
-    "Ucraino"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2024-11-01",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "4.8E"
-  },
-  {
    "id": "24359",
    "nome": "2+2 Marafon",
    "key": "2 2 marafon",
@@ -32124,29 +32101,6 @@
    "bouquet": [],
    "sito": "",
    "agg": "2024-01-01",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "4.8E"
-  },
-  {
-   "id": "15827",
-   "nome": "Karavan TV",
-   "key": "karavan tv",
-   "paese": "Ucraina",
-   "genere": "Varie",
-   "lingue": [
-    "Ucraino"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2025-09-02",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -36499,52 +36453,6 @@
    "pos": "7W"
   },
   {
-   "id": "23660",
-   "nome": "Alkass Nine HD",
-   "key": "alkass nine",
-   "paese": "Qatar",
-   "genere": "Generalista",
-   "lingue": [
-    "Arabo"
-   ],
-   "ris": "HD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-11-10",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "7W"
-  },
-  {
-   "id": "23661",
-   "nome": "Alkass Ten HD",
-   "key": "alkass ten",
-   "paese": "Qatar",
-   "genere": "Generalista",
-   "lingue": [
-    "Arabo"
-   ],
-   "ris": "HD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-11-10",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "7W"
-  },
-  {
    "id": "5346",
    "nome": "Al Rahma TV",
    "key": "al rahma tv",
@@ -38033,27 +37941,6 @@
    "pos": "7W"
   },
   {
-   "id": "25210",
-   "nome": "Wild TV",
-   "key": "wild tv",
-   "paese": "U.S.A.",
-   "genere": "Documentari",
-   "lingue": [],
-   "ris": "HD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-04-12",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "7W"
-  },
-  {
    "id": "24404",
    "nome": "Ayozat TV",
    "key": "ayozat tv",
@@ -38066,27 +37953,6 @@
    "bouquet": [],
    "sito": "",
    "agg": "2026-04-12",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "7W"
-  },
-  {
-   "id": "25545",
-   "nome": "Strongman Champions League",
-   "key": "strongman champions league",
-   "paese": "U.S.A.",
-   "genere": "Sport",
-   "lingue": [],
-   "ris": "HD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-03-02",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -38298,29 +38164,6 @@
    "bouquet": [],
    "sito": "http://www.baghdad-tv.net/",
    "agg": "2025-04-12",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "7W"
-  },
-  {
-   "id": "16461",
-   "nome": "Dijlah HD",
-   "key": "dijlah",
-   "paese": "Iraq",
-   "genere": "Varie",
-   "lingue": [
-    "Arabo"
-   ],
-   "ris": "HD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-10-17",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -39381,29 +39224,6 @@
     "paese": "Francia",
     "ente": "France Médias Monde"
    },
-   "pos": "7W"
-  },
-  {
-   "id": "25698",
-   "nome": "EI Jumhuria TV",
-   "key": "ei jumhuria tv",
-   "paese": "",
-   "genere": "Varie",
-   "lingue": [
-    "Arabo"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-03-02",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
    "pos": "7W"
   },
   {
@@ -44638,6 +44458,29 @@
    "pos": "7W"
   },
   {
+   "id": "26270",
+   "nome": "MBC Masr Comedy HD",
+   "key": "mbc masr comedy",
+   "paese": "Emirati Arabi Uniti",
+   "genere": "Commedia",
+   "lingue": [
+    "Arabo"
+   ],
+   "ris": "HD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-16",
+   "ricezione": "difficile",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "7W"
+  },
+  {
    "id": "5349",
    "nome": "A TV",
    "key": "a tv",
@@ -45422,6 +45265,29 @@
    "key": "amharasat tv",
    "paese": "Somalia",
    "genere": "Notizie",
+   "lingue": [
+    "Arabo"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-11-07",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "7W"
+  },
+  {
+   "id": "25698",
+   "nome": "EI Jumhuria TV",
+   "key": "ei jumhuria tv",
+   "paese": "",
+   "genere": "Varie",
    "lingue": [
     "Arabo"
    ],
