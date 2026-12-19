@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-18 04:56",
+  "aggiornato": "2026-12-19 04:52",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -121,8 +121,8 @@
    "nome": "Eutelsat 5°W",
    "satelliti": "Eutelsat 5 West B",
    "lon": -5.0,
-   "canali": 102,
-   "hd": 84,
+   "canali": 103,
+   "hd": 85,
    "uhd": 1,
    "parziali": 2
   },
@@ -25023,6 +25023,29 @@
    "pos": "9E"
   },
   {
+   "id": "19941",
+   "nome": "Radio Kiss Kiss TV",
+   "key": "radio kiss kiss tv",
+   "paese": "Italia",
+   "genere": "Intrattenimento",
+   "lingue": [
+    "Italiano"
+   ],
+   "ris": "HD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-18",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "mis",
+   "isi": 1,
+   "pls": "Root+8",
+   "pubblico": null,
+   "pos": "9E"
+  },
+  {
    "id": "22406",
    "nome": "Italia 121",
    "key": "italia 121",
@@ -28788,29 +28811,6 @@
    "cas": [],
    "bouquet": [],
    "sito": "http://www.tv2000.it/",
-   "agg": "2022-07-10",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "mis",
-   "isi": 35,
-   "pls": "",
-   "pubblico": null,
-   "pos": "9E"
-  },
-  {
-   "id": "19941",
-   "nome": "Radio Kiss Kiss TV",
-   "key": "radio kiss kiss tv",
-   "paese": "Italia",
-   "genere": "Intrattenimento",
-   "lingue": [
-    "Italiano"
-   ],
-   "ris": "HD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
    "agg": "2022-07-10",
    "ricezione": "buona",
    "nota": "",
@@ -33860,6 +33860,29 @@
     "paese": "Italia",
     "ente": "RAI"
    },
+   "pos": "5W"
+  },
+  {
+   "id": "19941",
+   "nome": "Radio Kiss Kiss TV",
+   "key": "radio kiss kiss tv",
+   "paese": "Italia",
+   "genere": "Intrattenimento",
+   "lingue": [
+    "Italiano"
+   ],
+   "ris": "HD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-18",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "mis",
+   "isi": 1,
+   "pls": "Gold+262140",
+   "pubblico": null,
    "pos": "5W"
   },
   {

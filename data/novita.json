@@ -1,11 +1,50 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-18 04:56",
+  "aggiornato": "2026-12-19 04:52",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
  "eventi": [
+  {
+   "data": "2026-12-18",
+   "pos": "9E",
+   "satellite": "Eutelsat 9B",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Radio Kiss Kiss TV",
+   "paese": "Italia",
+   "bouquet": "",
+   "ris": "",
+   "key": "radio kiss kiss tv",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-18",
+   "pos": "0.8W",
+   "satellite": "Thor 5",
+   "tipo": "uscita",
+   "chiuso": false,
+   "nome": "GOD Europe",
+   "paese": "Regno Unito",
+   "bouquet": "",
+   "ris": "",
+   "key": "god europe",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-18",
+   "pos": "5W",
+   "satellite": "Eutelsat 5 West B",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Radio Kiss Kiss TV",
+   "paese": "Italia",
+   "bouquet": "",
+   "ris": "",
+   "key": "radio kiss kiss tv",
+   "in_lista": true
+  },
   {
    "data": "2026-12-17",
    "pos": "19.2E",
@@ -1331,32 +1370,6 @@
    "ris": "",
    "key": "clubland tv",
    "in_lista": false
-  },
-  {
-   "data": "2026-11-18",
-   "pos": "23.5E",
-   "satellite": "Astra 3C",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "We-Ukraine",
-   "paese": "Ucraina",
-   "bouquet": "",
-   "ris": "",
-   "key": "we ukraine",
-   "in_lista": true
-  },
-  {
-   "data": "2026-11-18",
-   "pos": "13E",
-   "satellite": "Hot Bird 13F",
-   "tipo": "uscita",
-   "chiuso": true,
-   "nome": "BogBlagTV",
-   "paese": "U.S.A.",
-   "bouquet": "",
-   "ris": "",
-   "key": "bogblagtv",
-   "in_lista": true
   }
  ]
 }
