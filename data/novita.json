@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-19 17:33",
+  "aggiornato": "2026-12-20 05:00",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -1357,32 +1357,6 @@
    "ris": "",
    "key": "viewmedia promo",
    "in_lista": true
-  },
-  {
-   "data": "2026-11-19",
-   "pos": "28.2E",
-   "satellite": "Astra 2G",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "NOW Christmas",
-   "paese": "Regno Unito",
-   "bouquet": "",
-   "ris": "",
-   "key": "now christmas",
-   "in_lista": true
-  },
-  {
-   "data": "2026-11-19",
-   "pos": "28.2E",
-   "satellite": "Astra 2G",
-   "tipo": "uscita",
-   "chiuso": true,
-   "nome": "Clubland TV",
-   "paese": "",
-   "bouquet": "Sky Digital",
-   "ris": "",
-   "key": "clubland tv",
-   "in_lista": false
   }
  ]
 }
