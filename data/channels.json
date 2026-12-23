@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-22 06:48",
+  "aggiornato": "2026-12-23 05:47",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -71,7 +71,7 @@
    "nome": "Hotbird 13°E",
    "satelliti": "Hot Bird 13F/13G",
    "lon": 13.0,
-   "canali": 231,
+   "canali": 230,
    "hd": 134,
    "uhd": 1,
    "parziali": 8
@@ -21869,7 +21869,7 @@
    "cas": [],
    "bouquet": [],
    "sito": "",
-   "agg": "2026-11-21",
+   "agg": "2026-12-22",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -22106,29 +22106,6 @@
     "Arabo"
    ],
    "ris": "HD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2025-03-07",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "13E"
-  },
-  {
-   "id": "13916",
-   "nome": "Zad TV",
-   "key": "zad tv",
-   "paese": "Arabia Saudita",
-   "genere": "Religione",
-   "lingue": [
-    "Arabo"
-   ],
-   "ris": "SD",
    "stato": "chiaro",
    "cas": [],
    "bouquet": [],
