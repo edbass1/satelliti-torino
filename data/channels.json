@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-23 05:47",
+  "aggiornato": "2026-12-23 19:41",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -32,7 +32,7 @@
    "satelliti": "Astra 2E/2F/2G",
    "lon": 28.2,
    "canali": 229,
-   "hd": 80,
+   "hd": 79,
    "uhd": 0,
    "parziali": 2
   },
@@ -7437,14 +7437,14 @@
    "lingue": [
     "Inglese"
    ],
-   "ris": "HD",
+   "ris": "SD",
    "stato": "chiaro",
    "cas": [],
    "bouquet": [
     "Sky Digital"
    ],
    "sito": "",
-   "agg": "2025-09-29",
+   "agg": "2026-12-23",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -7670,7 +7670,7 @@
     "Sky Digital"
    ],
    "sito": "http://www.five.tv/us/",
-   "agg": "2023-09-19",
+   "agg": "2026-12-23",
    "ricezione": "difficile",
    "nota": "",
    "ms": "",
@@ -7695,7 +7695,7 @@
     "Sky Digital"
    ],
    "sito": "http://www.five.tv/us/",
-   "agg": "2023-09-19",
+   "agg": "2026-12-23",
    "ricezione": "difficile",
    "nota": "",
    "ms": "",
@@ -7720,7 +7720,7 @@
     "Sky Digital"
    ],
    "sito": "http://www.five.tv/fiver/",
-   "agg": "2023-09-19",
+   "agg": "2026-12-23",
    "ricezione": "difficile",
    "nota": "",
    "ms": "",
@@ -7768,7 +7768,7 @@
     "Sky Digital"
    ],
    "sito": "http://www.five.tv/fiver/",
-   "agg": "2023-09-19",
+   "agg": "2026-12-23",
    "ricezione": "difficile",
    "nota": "",
    "ms": "",
@@ -7793,7 +7793,7 @@
     "Sky Digital"
    ],
    "sito": "http://www.channel5.com/",
-   "agg": "2025-03-22",
+   "agg": "2026-12-23",
    "ricezione": "difficile",
    "nota": "",
    "ms": "",
@@ -7843,7 +7843,7 @@
     "Sky Digital"
    ],
    "sito": "",
-   "agg": "2023-09-19",
+   "agg": "2026-12-23",
    "ricezione": "difficile",
    "nota": "",
    "ms": "",
@@ -9746,11 +9746,9 @@
    "ris": "SD",
    "stato": "chiaro",
    "cas": [],
-   "bouquet": [
-    "Sky Digital"
-   ],
+   "bouquet": [],
    "sito": "http://www.god.tv/home.php?r=UK",
-   "agg": "2026-08-28",
+   "agg": "2026-12-23",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -9771,11 +9769,9 @@
    "ris": "SD",
    "stato": "chiaro",
    "cas": [],
-   "bouquet": [
-    "Sky Digital"
-   ],
+   "bouquet": [],
    "sito": "http://www.revelationtv.com/",
-   "agg": "2026-08-28",
+   "agg": "2026-12-23",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
