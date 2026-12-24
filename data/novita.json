@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-23 19:41",
+  "aggiornato": "2026-12-24 05:53",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -1187,32 +1187,6 @@
    "bouquet": "",
    "ris": "",
    "key": "saher allayaly",
-   "in_lista": false
-  },
-  {
-   "data": "2026-11-23",
-   "pos": "7W",
-   "satellite": "Eutelsat 7 West A",
-   "tipo": "uscita",
-   "chiuso": false,
-   "nome": "Libya G+",
-   "paese": "",
-   "bouquet": "",
-   "ris": "",
-   "key": "libya g",
-   "in_lista": false
-  },
-  {
-   "data": "2026-11-23",
-   "pos": "7W",
-   "satellite": "Eutelsat 7 West A",
-   "tipo": "uscita",
-   "chiuso": true,
-   "nome": "Injaz TV",
-   "paese": "",
-   "bouquet": "",
-   "ris": "",
-   "key": "injaz tv",
    "in_lista": false
   }
  ]
