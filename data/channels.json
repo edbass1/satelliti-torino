@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-24 05:53",
+  "aggiornato": "2026-12-24 19:19",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -21,7 +21,7 @@
    "nome": "Hellas Sat 39°E",
    "satelliti": "Hellas Sat 3/4",
    "lon": 39.0,
-   "canali": 30,
+   "canali": 28,
    "hd": 14,
    "uhd": 1,
    "parziali": 2
@@ -5148,56 +5148,6 @@
    ],
    "sito": "",
    "agg": "2023-11-01",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "39E"
-  },
-  {
-   "id": "25617",
-   "nome": "Big Brother VIP Albania 1",
-   "key": "big brother vip albania 1",
-   "paese": "Albania",
-   "genere": "Reality",
-   "lingue": [
-    "Albanese"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [
-    "Tring Digital"
-   ],
-   "sito": "",
-   "agg": "2026-12-05",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "39E"
-  },
-  {
-   "id": "25618",
-   "nome": "Big Brother VIP Albania 2",
-   "key": "big brother vip albania 2",
-   "paese": "Albania",
-   "genere": "Reality",
-   "lingue": [
-    "Albanese"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [
-    "Tring Digital"
-   ],
-   "sito": "",
-   "agg": "2026-12-05",
    "ricezione": "buona",
    "nota": "",
    "ms": "",

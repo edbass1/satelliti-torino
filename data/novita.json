@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-24 05:53",
+  "aggiornato": "2026-12-24 19:19",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -693,7 +693,7 @@
    "bouquet": "Tring Digital",
    "ris": "",
    "key": "big brother vip albania 1",
-   "in_lista": true
+   "in_lista": false
   },
   {
    "data": "2026-12-05",
@@ -706,7 +706,7 @@
    "bouquet": "Tring Digital",
    "ris": "",
    "key": "big brother vip albania 2",
-   "in_lista": true
+   "in_lista": false
   },
   {
    "data": "2026-12-05",
