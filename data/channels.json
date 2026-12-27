@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-25 05:39",
+  "aggiornato": "2026-12-27 18:49",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -101,8 +101,8 @@
    "nome": "Astra 4.8°E",
    "satelliti": "Astra 4A / SES 5",
    "lon": 4.8,
-   "canali": 38,
-   "hd": 16,
+   "canali": 39,
+   "hd": 18,
    "uhd": 0,
    "parziali": 0
   },
@@ -6835,9 +6835,9 @@
    "pos": "28.2E"
   },
   {
-   "id": "12202",
-   "nome": "NOW Christmas",
-   "key": "now christmas",
+   "id": "5934",
+   "nome": "Clubland TV",
+   "key": "clubland tv",
    "paese": "Regno Unito",
    "genere": "Musica",
    "lingue": [
@@ -6848,7 +6848,7 @@
    "cas": [],
    "bouquet": [],
    "sito": "",
-   "agg": "2026-11-19",
+   "agg": "2026-12-27",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -31498,6 +31498,75 @@
    "pos": "7E"
   },
   {
+   "id": "19251",
+   "nome": "Fana TV",
+   "key": "fana tv",
+   "paese": "Etiopia",
+   "genere": "Generalista",
+   "lingue": [
+    "Amarico"
+   ],
+   "ris": "HD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-27",
+   "ricezione": "difficile",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "4.8E"
+  },
+  {
+   "id": "24027",
+   "nome": "NBC Ethiopia",
+   "key": "nbc ethiopia",
+   "paese": "Etiopia",
+   "genere": "Generalista",
+   "lingue": [
+    "Amarico"
+   ],
+   "ris": "HD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-27",
+   "ricezione": "difficile",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "4.8E"
+  },
+  {
+   "id": "20610",
+   "nome": "OBN Horn of Africa",
+   "key": "obn horn of africa",
+   "paese": "",
+   "genere": "Varie",
+   "lingue": [
+    "Inglese"
+   ],
+   "ris": "HD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2026-12-27",
+   "ricezione": "difficile",
+   "nota": "",
+   "ms": "",
+   "isi": null,
+   "pls": "",
+   "pubblico": null,
+   "pos": "4.8E"
+  },
+  {
    "id": "25430",
    "nome": "Wedding Channel Africa",
    "key": "wedding channel africa",
@@ -31567,52 +31636,6 @@
    "pos": "4.8E"
   },
   {
-   "id": "11638",
-   "nome": "TVC News",
-   "key": "tvc news",
-   "paese": "Nigeria",
-   "genere": "Notizie",
-   "lingue": [
-    "Inglese"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "http://www.tvcnews.tv/",
-   "agg": "2024-11-10",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "4.8E"
-  },
-  {
-   "id": "15795",
-   "nome": "TVC Entertainment",
-   "key": "tvc entertainment",
-   "paese": "Nigeria",
-   "genere": "Intrattenimento",
-   "lingue": [
-    "Inglese"
-   ],
-   "ris": "HD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2024-11-10",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "4.8E"
-  },
-  {
    "id": "16039",
    "nome": "TVGE International",
    "key": "tvge international",
@@ -31672,7 +31695,7 @@
    "cas": [],
    "bouquet": [],
    "sito": "",
-   "agg": "2021-11-13",
+   "agg": "2026-12-27",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -31695,7 +31718,7 @@
    "cas": [],
    "bouquet": [],
    "sito": "http://www.nta.com.ng/",
-   "agg": "2025-07-18",
+   "agg": "2026-12-27",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
