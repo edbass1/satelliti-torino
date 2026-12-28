@@ -1,11 +1,63 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-28 05:46",
+  "aggiornato": "2026-12-28 23:00",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
  "eventi": [
+  {
+   "data": "2026-12-28",
+   "pos": "19.2E",
+   "satellite": "Astra 1N",
+   "tipo": "uscita",
+   "chiuso": false,
+   "nome": "Shop LC",
+   "paese": "Austria",
+   "bouquet": "",
+   "ris": "",
+   "key": "shop lc",
+   "in_lista": true
+  },
+  {
+   "data": "2026-12-28",
+   "pos": "19.2E",
+   "satellite": "Astra 1N",
+   "tipo": "uscita",
+   "chiuso": true,
+   "nome": "Telegold",
+   "paese": "",
+   "bouquet": "",
+   "ris": "",
+   "key": "telegold",
+   "in_lista": false
+  },
+  {
+   "data": "2026-12-28",
+   "pos": "19.2E",
+   "satellite": "Astra 1N",
+   "tipo": "uscita",
+   "chiuso": true,
+   "nome": "Sex Kontakte",
+   "paese": "",
+   "bouquet": "",
+   "ris": "",
+   "key": "sex kontakte",
+   "in_lista": false
+  },
+  {
+   "data": "2026-12-28",
+   "pos": "19.2E",
+   "satellite": "Astra 1N",
+   "tipo": "uscita",
+   "chiuso": true,
+   "nome": "Babestation24 (Germany)",
+   "paese": "",
+   "bouquet": "",
+   "ris": "",
+   "key": "babestation24 germany",
+   "in_lista": false
+  },
   {
    "data": "2026-12-27",
    "pos": "28.2E",

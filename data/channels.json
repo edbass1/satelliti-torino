@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-28 05:46",
+  "aggiornato": "2026-12-28 23:00",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -51,7 +51,7 @@
    "nome": "Astra 19.2°E",
    "satelliti": "Astra 1M/1N/1P",
    "lon": 19.2,
-   "canali": 204,
+   "canali": 201,
    "hd": 103,
    "uhd": 0,
    "parziali": 8
@@ -16815,75 +16815,6 @@
    "bouquet": [],
    "sito": "",
    "agg": "2026-12-17",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "19.2E"
-  },
-  {
-   "id": "24663",
-   "nome": "Telegold",
-   "key": "telegold",
-   "paese": "Germania",
-   "genere": "Intrattenimento",
-   "lingue": [
-    "Tedesco"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-12-17",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "19.2E"
-  },
-  {
-   "id": "7496",
-   "nome": "Sex Kontakte",
-   "key": "sex kontakte",
-   "paese": "Germania",
-   "genere": "Adulti",
-   "lingue": [
-    "Tedesco"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-11-05",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "19.2E"
-  },
-  {
-   "id": "18519",
-   "nome": "Babestation24 (Germany)",
-   "key": "babestation24 germany",
-   "paese": "Germania",
-   "genere": "Adulti",
-   "lingue": [
-    "Tedesco"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-11-05",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
