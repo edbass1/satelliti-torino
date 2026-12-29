@@ -1,11 +1,24 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-29 06:56",
+  "aggiornato": "2026-12-29 20:39",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
  "eventi": [
+  {
+   "data": "2026-12-29",
+   "pos": "30W",
+   "satellite": "Hispasat 30W-6",
+   "tipo": "entrata",
+   "chiuso": false,
+   "nome": "Sahar TV Bosnian",
+   "paese": "Iran",
+   "bouquet": "",
+   "ris": "",
+   "key": "sahar tv bosnian",
+   "in_lista": true
+  },
   {
    "data": "2026-12-28",
    "pos": "19.2E",

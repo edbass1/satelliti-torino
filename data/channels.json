@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-29 06:56",
+  "aggiornato": "2026-12-29 20:39",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -142,7 +142,7 @@
    "satelliti": "Hispasat 30W-5/30W-6",
    "lon": -30.0,
    "canali": 17,
-   "hd": 9,
+   "hd": 10,
    "uhd": 0,
    "parziali": 0
   }
@@ -45376,12 +45376,12 @@
    "lingue": [
     "Inglese"
    ],
-   "ris": "SD",
+   "ris": "HD",
    "stato": "chiaro",
    "cas": [],
    "bouquet": [],
    "sito": "",
-   "agg": "2026-12-12",
+   "agg": "2026-12-29",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -45391,20 +45391,20 @@
    "pos": "30W"
   },
   {
-   "id": "12769",
-   "nome": "Al Bayyinah TV",
-   "key": "al bayyinah tv",
-   "paese": "Libia",
-   "genere": "Varie",
+   "id": "9691",
+   "nome": "Hispan TV HD",
+   "key": "hispan tv",
+   "paese": "Spagna",
+   "genere": "Viaggi",
    "lingue": [
-    "Arabo"
+    "Inglese"
    ],
    "ris": "HD",
    "stato": "chiaro",
    "cas": [],
    "bouquet": [],
-   "sito": "http://www.albayyinah.tv/",
-   "agg": "2026-11-21",
+   "sito": "",
+   "agg": "2026-12-29",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -45414,20 +45414,20 @@
    "pos": "30W"
   },
   {
-   "id": "9403",
-   "nome": "Hispan TV",
-   "key": "hispan tv",
+   "id": "16095",
+   "nome": "Sahar TV Bosnian",
+   "key": "sahar tv bosnian",
    "paese": "Iran",
    "genere": "Generalista",
    "lingue": [
-    "Arabo"
+    "Bosniaco"
    ],
    "ris": "SD",
    "stato": "chiaro",
    "cas": [],
    "bouquet": [],
-   "sito": "http://www.hispantv.com/",
-   "agg": "2026-11-21",
+   "sito": "",
+   "agg": "2026-12-29",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
