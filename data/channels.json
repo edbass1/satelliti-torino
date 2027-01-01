@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2027-01-01 06:21",
+  "aggiornato": "2027-01-01 20:28",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -51,7 +51,7 @@
    "nome": "Astra 19.2°E",
    "satelliti": "Astra 1M/1N/1P",
    "lon": 19.2,
-   "canali": 201,
+   "canali": 200,
    "hd": 103,
    "uhd": 0,
    "parziali": 8
@@ -71,17 +71,17 @@
    "nome": "Hotbird 13°E",
    "satelliti": "Hot Bird 13F/13G",
    "lon": 13.0,
-   "canali": 231,
-   "hd": 135,
+   "canali": 224,
+   "hd": 134,
    "uhd": 1,
-   "parziali": 8
+   "parziali": 7
   },
   {
    "pos": "9E",
    "nome": "Eutelsat 9°E",
    "satelliti": "Eutelsat 9B",
    "lon": 9.0,
-   "canali": 298,
+   "canali": 299,
    "hd": 218,
    "uhd": 0,
    "parziali": 1
@@ -12608,87 +12608,72 @@
    "pos": "19.2E"
   },
   {
-   "id": "12236",
-   "nome": "Tagesschau 24 HD",
-   "key": "tagesschau 24",
+   "id": "26297",
+   "nome": "DMF 3 HD",
+   "key": "dmf 3",
    "paese": "Germania",
-   "genere": "Notizie",
+   "genere": "Intrattenimento",
    "lingue": [
     "Tedesco"
    ],
    "ris": "HD",
    "stato": "chiaro",
    "cas": [],
-   "bouquet": [
-    "ARD Digital"
-   ],
+   "bouquet": [],
    "sito": "",
-   "agg": "2025-02-13",
+   "agg": "2027-01-01",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
    "isi": null,
    "pls": "",
-   "pubblico": {
-    "paese": "Germania",
-    "ente": "ARD"
-   },
+   "pubblico": null,
    "pos": "19.2E"
   },
   {
-   "id": "15417",
-   "nome": "One HD",
-   "key": "one",
+   "id": "26296",
+   "nome": "DMF 1 HD",
+   "key": "dmf 1",
    "paese": "Germania",
-   "genere": "Generalista",
+   "genere": "Intrattenimento",
    "lingue": [
     "Tedesco"
    ],
    "ris": "HD",
    "stato": "chiaro",
    "cas": [],
-   "bouquet": [
-    "ARD Digital"
-   ],
+   "bouquet": [],
    "sito": "",
-   "agg": "2025-02-13",
+   "agg": "2027-01-01",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
    "isi": null,
    "pls": "",
-   "pubblico": {
-    "paese": "Germania",
-    "ente": "ARD"
-   },
+   "pubblico": null,
    "pos": "19.2E"
   },
   {
-   "id": "18567",
-   "nome": "ARD-alpha HD",
-   "key": "ard alpha",
+   "id": "26295",
+   "nome": "Telegold HD",
+   "key": "telegold",
    "paese": "Germania",
-   "genere": "Generalista",
+   "genere": "Intrattenimento",
    "lingue": [
     "Tedesco"
    ],
    "ris": "HD",
    "stato": "chiaro",
    "cas": [],
-   "bouquet": [
-    "ARD Digital"
-   ],
+   "bouquet": [],
    "sito": "",
-   "agg": "2025-02-13",
+   "agg": "2027-01-01",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
    "isi": null,
    "pls": "",
-   "pubblico": {
-    "paese": "Germania",
-    "ente": "ARD"
-   },
+   "pubblico": null,
    "pos": "19.2E"
   },
   {
@@ -13096,18 +13081,20 @@
    "pos": "19.2E"
   },
   {
-   "id": "23555",
-   "nome": "Lilo.TV",
-   "key": "lilo tv",
+   "id": "26298",
+   "nome": "Dokusat 2",
+   "key": "dokusat 2",
    "paese": "Germania",
-   "genere": "Televendite",
-   "lingue": [],
+   "genere": "Documentari",
+   "lingue": [
+    "Tedesco"
+   ],
    "ris": "SD",
    "stato": "chiaro",
    "cas": [],
    "bouquet": [],
    "sito": "",
-   "agg": "2025-12-15",
+   "agg": "2027-01-01",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -13294,29 +13281,6 @@
     "Tedesco"
    ],
    "ris": "HD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2025-01-17",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "19.2E"
-  },
-  {
-   "id": "18194",
-   "nome": "TV1 OOE",
-   "key": "tv1 ooe",
-   "paese": "Austria",
-   "genere": "Varie",
-   "lingue": [
-    "Tedesco"
-   ],
-   "ris": "SD",
    "stato": "chiaro",
    "cas": [],
    "bouquet": [],
@@ -13543,7 +13507,7 @@
     "ZDF Vision"
    ],
    "sito": "http://infokanal.zdf.de/",
-   "agg": "2025-01-17",
+   "agg": "2027-01-01",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -13599,7 +13563,7 @@
     "ZDF Vision"
    ],
    "sito": "",
-   "agg": "2025-03-08",
+   "agg": "2027-01-01",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -18869,104 +18833,6 @@
    "pos": "13E"
   },
   {
-   "id": "21260",
-   "nome": "Home TV Polska",
-   "key": "home tv polska",
-   "paese": "Polonia",
-   "genere": "Varie",
-   "lingue": [
-    "Polacco"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [
-    "Orange Polska",
-    "Platforma Canal+"
-   ],
-   "sito": "",
-   "agg": "2026-09-02",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "13E"
-  },
-  {
-   "id": "26246",
-   "nome": "Music Gold",
-   "key": "music gold",
-   "paese": "Polonia",
-   "genere": "Musica",
-   "lingue": [
-    "Polacco"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-12-01",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "13E"
-  },
-  {
-   "id": "26247",
-   "nome": "Music TV",
-   "key": "music tv",
-   "paese": "Polonia",
-   "genere": "Musica",
-   "lingue": [
-    "Polacco"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-12-01",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "13E"
-  },
-  {
-   "id": "12192",
-   "nome": "Power TV (Poland)",
-   "key": "power tv poland",
-   "paese": "Polonia",
-   "genere": "Varie",
-   "lingue": [
-    "Polacco"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [
-    "Orange Polska",
-    "Platforma Canal+"
-   ],
-   "sito": "",
-   "agg": "2026-09-02",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "13E"
-  },
-  {
    "id": "2775",
    "nome": "Al Maghribia",
    "key": "al maghribia",
@@ -20379,29 +20245,6 @@
    "bouquet": [],
    "sito": "",
    "agg": "2025-10-09",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "13E"
-  },
-  {
-   "id": "18695",
-   "nome": "CNBC Europe HD",
-   "key": "cnbc europe",
-   "paese": "U.S.A.",
-   "genere": "Economia",
-   "lingue": [
-    "Inglese"
-   ],
-   "ris": "HD",
-   "stato": "parziale",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2025-12-07",
    "ricezione": "buona",
    "nota": "",
    "ms": "",
@@ -22655,29 +22498,6 @@
    "pos": "13E"
   },
   {
-   "id": "26194",
-   "nome": "Al Jazeera Live",
-   "key": "al jazeera live",
-   "paese": "Qatar",
-   "genere": "Notizie",
-   "lingue": [
-    "Arabo"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-11-01",
-   "ricezione": "buona",
-   "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "13E"
-  },
-  {
    "id": "137",
    "nome": "RTP International",
    "key": "rtp international",
@@ -22843,29 +22663,6 @@
    "agg": "2026-03-01",
    "ricezione": "buona",
    "nota": "",
-   "ms": "",
-   "isi": null,
-   "pls": "",
-   "pubblico": null,
-   "pos": "13E"
-  },
-  {
-   "id": "2799",
-   "nome": "TV Congo",
-   "key": "tv congo",
-   "paese": "Congo",
-   "genere": "Generalista",
-   "lingue": [
-    "Francese"
-   ],
-   "ris": "SD",
-   "stato": "chiaro",
-   "cas": [],
-   "bouquet": [],
-   "sito": "",
-   "agg": "2026-06-26",
-   "ricezione": "buona",
-   "nota": "solo di giorno",
    "ms": "",
    "isi": null,
    "pls": "",
@@ -27915,6 +27712,29 @@
    "bouquet": [],
    "sito": "",
    "agg": "2022-07-03",
+   "ricezione": "buona",
+   "nota": "",
+   "ms": "mis",
+   "isi": 21,
+   "pls": "Root+8",
+   "pubblico": null,
+   "pos": "9E"
+  },
+  {
+   "id": "23072",
+   "nome": "Teleclub Italia",
+   "key": "teleclub italia",
+   "paese": "Italia",
+   "genere": "Varie",
+   "lingue": [
+    "Italiano"
+   ],
+   "ris": "SD",
+   "stato": "chiaro",
+   "cas": [],
+   "bouquet": [],
+   "sito": "",
+   "agg": "2027-01-01",
    "ricezione": "buona",
    "nota": "",
    "ms": "mis",
@@ -41875,7 +41695,7 @@
    "bouquet": [],
    "sito": "",
    "agg": "2026-12-04",
-   "ricezione": "buona",
+   "ricezione": "difficile",
    "nota": "",
    "ms": "",
    "isi": null,
