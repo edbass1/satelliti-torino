@@ -1,7 +1,7 @@
 {
  "meta": {
   "fonte": "KingOfSat (it.kingofsat.net)",
-  "aggiornato": "2026-12-31 06:08",
+  "aggiornato": "2027-01-01 06:21",
   "luogo": "Torino (45.07°N, 7.69°E)",
   "fuso": "Europe/Rome"
  },
@@ -992,84 +992,6 @@
    "bouquet": "",
    "ris": "HD",
    "key": "imam reza tv",
-   "in_lista": true
-  },
-  {
-   "data": "2026-12-01",
-   "pos": "42E",
-   "satellite": "Turksat 6A",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "Ekotürk HD",
-   "paese": "Turchia",
-   "bouquet": "",
-   "ris": "HD",
-   "key": "ekoturk",
-   "in_lista": true
-  },
-  {
-   "data": "2026-12-01",
-   "pos": "23.5E",
-   "satellite": "Astra 3C",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "Pryamiy",
-   "paese": "Ucraina",
-   "bouquet": "",
-   "ris": "",
-   "key": "pryamiy",
-   "in_lista": true
-  },
-  {
-   "data": "2026-12-01",
-   "pos": "23.5E",
-   "satellite": "Astra 3C",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "We-Ukraine+",
-   "paese": "Ucraina",
-   "bouquet": "",
-   "ris": "",
-   "key": "we ukraine",
-   "in_lista": true
-  },
-  {
-   "data": "2026-12-01",
-   "pos": "23.5E",
-   "satellite": "Astra 3C",
-   "tipo": "uscita",
-   "chiuso": false,
-   "nome": "1+1",
-   "paese": "",
-   "bouquet": "",
-   "ris": "",
-   "key": "1 1",
-   "in_lista": false
-  },
-  {
-   "data": "2026-12-01",
-   "pos": "13E",
-   "satellite": "Hot Bird 13G",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "Music Gold",
-   "paese": "Polonia",
-   "bouquet": "",
-   "ris": "",
-   "key": "music gold",
-   "in_lista": true
-  },
-  {
-   "data": "2026-12-01",
-   "pos": "13E",
-   "satellite": "Hot Bird 13G",
-   "tipo": "entrata",
-   "chiuso": false,
-   "nome": "Music TV",
-   "paese": "Polonia",
-   "bouquet": "",
-   "ris": "",
-   "key": "music tv",
    "in_lista": true
   }
  ]
